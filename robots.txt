@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /README.md
+Disallow: /CHANGELOG.md
+
+Sitemap: https://yourusername.github.io/TurboFix-Automotive/sitemap.xml
